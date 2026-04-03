@@ -1,0 +1,348 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Linux is Everywhere",
+      "type": "matching",
+      "description": "Match the descriptions with the correct options",
+      "readingText": "If you own a smartphone that isn't an iPhone, you are likely carrying a version of Linux in your pocket. Android is based on the Linux kernel, allowing manufacturers to create a flexible and powerful interface. This open-source foundation is the reason why mobile technology has advanced so rapidly across the globe.\n\nWhen you browse the web or use social media, your requests are processed by massive servers. Over 90% of the world's cloud infrastructure and almost 100% of the top 500 supercomputers run on Linux. Its stability and security make it the only choice for handling the planet's most sensitive data.\n\nEven beyond Earth, Linux plays a vital role. NASA's Perseverance rover, which is currently exploring Mars, runs on a Linux-based operating system. In the harsh environment of space, where software failure can mean the end of a billion-dollar mission, engineers trust the reliability of open-source code.\n\nLinux is hidden in places you wouldn't expect. From smart microwave ovens and refrigerators to advanced home security systems, the kernel acts as a silent manager. Because it can be stripped down to a very small size, it is perfect for simple electronic devices that require constant, \"always-on\" connectivity.\n\nGlobal stock exchanges in New York, Tokyo, and London rely on Linux to execute millions of trades per second. In the world of high-finance, even a millisecond of delay can result in massive losses. Linux provides the \"real-time\" performance needed to keep the global economy moving without crashes.\n\nFor those who value their digital safety, Linux offers specialized versions for encryption and network testing. Unlike proprietary systems, anyone can inspect the code for \"backdoors\" or hidden vulnerabilities. This transparency is why the world's best security experts use it to protect information from hackers.",
+      "questions": [
+        {
+          "id": 1,
+          "stem": "The Android Revolution",
+          "correct": "G"
+        },
+        {
+          "id": 2,
+          "stem": "Powering the World's Data",
+          "correct": "B"
+        },
+        {
+          "id": 3,
+          "stem": "Space Exploration",
+          "correct": "H"
+        },
+        {
+          "id": 4,
+          "stem": "The Invisible Housekeeper",
+          "correct": "D"
+        },
+        {
+          "id": 5,
+          "stem": "Financial Stability",
+          "correct": "F"
+        },
+        {
+          "id": 6,
+          "stem": "Cybersecurity and Privacy",
+          "correct": "C"
+        }
+      ],
+      "options": {
+        "A": "to buy expensive software licenses",
+        "B": "to manage massive data storage and cloud systems",
+        "C": "to verify software for hidden threats and vulnerabilities",
+        "D": "to control everyday household appliances",
+        "E": "to navigate through the Helsinki University campus",
+        "F": "to process rapid and precise economic transactions",
+        "G": "to run operating systems on portable communication devices",
+        "H": "to perform scientific missions in extreme conditions"
+      },
+      "instruction": "Match each heading with the correct description A-H"
+    },
+    {
+      "id": 2,
+      "title": "The Architect of the Digital Age",
+      "type": "multiple_choice",
+      "description": "Answer multiple choice questions",
+      "readingText": "In 1991, a twenty-one-year-old student at the University of Helsinki named Linus Torvalds sent a simple email to a newsgroup. He announced that he was working on a free operating system as a \"hobby\" and that it wouldn't be \"big and professional.\" Little did he know that this project, which he named Linux, would eventually become the backbone of modern civilization.\n\nThe early years of Linux were defined by Torvalds' decision to release the source code to the public. At the time, the software industry was dominated by a \"closed\" model, where companies kept their code secret to maximize profits. Torvalds, however, believed that software should be like science: collaborative and transparent. By allowing anyone to see, modify, and distribute his code, he invited thousands of programmers from around the world to help fix bugs and add new features.\n\nThis led to the birth of the Open Source doctrine, a philosophy that has fundamentally changed the world. The core idea is that \"given enough eyes, all bugs are shallow.\" Because the code is open, it is constantly being audited by a global community. If a security flaw exists, it is usually found and patched within hours, whereas in closed systems, users might have to wait months for a company to release a fix. This collective intelligence makes open-source software more robust and secure than its private alternatives.\n\nFurthermore, the importance of this doctrine lies in its democratizing effect. It ensures that no single corporation can \"own\" the internet or control how we use our devices. Linux is free not just in terms of price, but in terms of liberty. Today, from the smallest alarm clock to the largest supercomputer, the world runs on the labor of volunteers and professionals who believe in sharing knowledge. Linus Torvalds remains the project's leader, proving that a single individual's commitment to transparency can empower the entire human race.",
+      "questions": [
+        {
+          "id": 7,
+          "stem": "Which statement is TRUE of Linus Torvalds' early project?",
+          "options": {
+            "A": "He expected it to become a global professional standard immediately.",
+            "B": "He developed it while working for a major software corporation.",
+            "C": "He initially considered it to be a simple personal hobby.",
+            "D": "He kept the code secret to ensure his academic success."
+          },
+          "correct": "C"
+        },
+        {
+          "id": 8,
+          "stem": "How did the software industry mostly operate before Linux became popular?",
+          "options": {
+            "A": "Companies shared their code to help each other fix bugs.",
+            "B": "Most software was free for students at Helsinki University.",
+            "C": "Programming was considered a branch of open science.",
+            "D": "Code was kept hidden from the public to increase profits."
+          },
+          "correct": "D"
+        },
+        {
+          "id": 9,
+          "stem": "What is the main principle of the \"Open Source doctrine\" mentioned in the text?",
+          "options": {
+            "A": "Software should only be used by professional engineers.",
+            "B": "Collaboration and public access lead to better software.",
+            "C": "Users should wait for companies to release security patches.",
+            "D": "Programming should be a private and solitary activity."
+          },
+          "correct": "B"
+        },
+        {
+          "id": 10,
+          "stem": "Why is open-source software considered more secure?",
+          "options": {
+            "A": "A global community constantly checks the code for errors.",
+            "B": "Only the most famous hackers are allowed to see the code.",
+            "C": "It costs a lot of money to find bugs in open systems.",
+            "D": "It is hidden in backdoors that nobody can find."
+          },
+          "correct": "A"
+        },
+        {
+          "id": 11,
+          "stem": "According to the author, what is the most significant impact of Linux?",
+          "options": {
+            "A": "It helped Linus Torvalds become the richest man in Finland.",
+            "B": "It allowed corporations to own all internet services.",
+            "C": "It prevents single entities from controlling global technology.",
+            "D": "It made all alarm clocks run faster than before."
+          },
+          "correct": "C"
+        }
+      ],
+      "instruction": "Select the correct answer (A, B, C, or D)"
+    },
+    {
+      "id": 3,
+      "title": "Scaling the Internet",
+      "type": "fill_blanks",
+      "description": "Fill in the blanks with the correct vocabulary",
+      "readingText": "The success of Linux is largely (12) __________ to its incredible versatility. Unlike other systems that require specific hardware, Linux can be (13) __________ to run on almost any processor. This flexibility has made it the (14) __________ choice for the engineers who built the modern internet. When companies like Google and Facebook began to (15) __________, they needed a system that could handle millions of users simultaneously without (16) __________ costs.\n\nOpen source provided the perfect (17) __________. Instead of paying expensive licensing fees, developers could (18) __________ their resources into improving the software itself. This (19) __________ approach led to the creation of the \"LAMP\" stack, a collection of tools that powered the first generation of dynamic websites. Today, as we move toward artificial intelligence and big data, Linux (20) __________ at the forefront of innovation. It is an (21) __________ tool that continues to evolve through the passion of its global community.",
+      "questions": [
+        {
+          "id": 12,
+          "stem": "The success of Linux is largely (12) __________ to its incredible versatility.",
+          "options": {
+            "A": "due",
+            "B": "thanks",
+            "C": "result",
+            "D": "because"
+          },
+          "correct": "A"
+        },
+        {
+          "id": 13,
+          "stem": "Linux can be (13) __________ to run on almost any processor.",
+          "options": {
+            "A": "broken",
+            "B": "modified",
+            "C": "refused",
+            "D": "forgotten"
+          },
+          "correct": "B"
+        },
+        {
+          "id": 14,
+          "stem": "This flexibility has made it the (14) __________ choice.",
+          "options": {
+            "A": "last",
+            "B": "hard",
+            "C": "obvious",
+            "D": "rare"
+          },
+          "correct": "C"
+        },
+        {
+          "id": 15,
+          "stem": "When companies like Google and Facebook began to (15) __________.",
+          "options": {
+            "A": "expand",
+            "B": "hide",
+            "C": "exit",
+            "D": "sleep"
+          },
+          "correct": "A"
+        },
+        {
+          "id": 16,
+          "stem": "Without (16) __________ costs.",
+          "options": {
+            "A": "low",
+            "B": "excessive",
+            "C": "small",
+            "D": "absent"
+          },
+          "correct": "B"
+        },
+        {
+          "id": 17,
+          "stem": "Open source provided the perfect (17) __________.",
+          "options": {
+            "A": "problem",
+            "B": "question",
+            "C": "solution",
+            "D": "mistake"
+          },
+          "correct": "C"
+        },
+        {
+          "id": 18,
+          "stem": "Developers could (18) __________ their resources.",
+          "options": {
+            "A": "pour",
+            "B": "waste",
+            "C": "lose",
+            "D": "keep"
+          },
+          "correct": "A"
+        },
+        {
+          "id": 19,
+          "stem": "This (19) __________ approach led to innovation.",
+          "options": {
+            "A": "private",
+            "B": "collaborative",
+            "C": "lonely",
+            "D": "secret"
+          },
+          "correct": "B"
+        },
+        {
+          "id": 20,
+          "stem": "Linux (20) __________ at the forefront of innovation.",
+          "options": {
+            "A": "remains",
+            "B": "leaves",
+            "C": "goes",
+            "D": "fails"
+          },
+          "correct": "A"
+        },
+        {
+          "id": 21,
+          "stem": "It is an (21) __________ tool.",
+          "options": {
+            "A": "essential",
+            "B": "useless",
+            "C": "optional",
+            "D": "old"
+          },
+          "correct": "A"
+        }
+      ],
+      "instruction": "Select the correct word from the dropdown"
+    },
+    {
+      "id": 4,
+      "title": "The Creation of Git",
+      "type": "grammar",
+      "description": "Transform the verbs into the correct grammatical form",
+      "readingText": "In 2005, Linus Torvalds (22) __________ (realize) that the tools used to manage the Linux code were no longer sufficient. He decided (23) __________ (write) a new system from scratch. In just two weeks, he created Git, a tool that (24) __________ (use) today by almost every software developer in the world. Since its release, Git (25) __________ (revolutionize) how teams collaborate on complex projects.\n\nA Lasting Legacy\n\nIf Linus Torvalds (26) __________ (not / decide) to give his work away for free, the internet as we know it might not exist. Today, we (27) __________ (benefit) from his vision every time we use a GPS. It is (28) __________ (easy) to forget how much we rely on his project. However, as technology (29) __________ (continue) to advance, the principles of open collaboration will remain (30) __________ (important) than ever.",
+      "questions": [
+        {
+          "id": 22,
+          "stem": "In 2005, Linus Torvalds (22) __________ (realize)",
+          "options": {
+            "A": "realizes",
+            "B": "realized",
+            "C": "has realized",
+            "D": "realizing"
+          },
+          "correct": "B"
+        },
+        {
+          "id": 23,
+          "stem": "He decided (23) __________ (write)",
+          "options": {
+            "A": "writing",
+            "B": "to write",
+            "C": "write",
+            "D": "written"
+          },
+          "correct": "B"
+        },
+        {
+          "id": 24,
+          "stem": "A tool that (24) __________ (use) today",
+          "options": {
+            "A": "is used",
+            "B": "uses",
+            "C": "used",
+            "D": "using"
+          },
+          "correct": "A"
+        },
+        {
+          "id": 25,
+          "stem": "Since its release, Git (25) __________ (revolutionize)",
+          "options": {
+            "A": "revolutionized",
+            "B": "revolutionizes",
+            "C": "has revolutionized",
+            "D": "is revolutionizing"
+          },
+          "correct": "C"
+        },
+        {
+          "id": 26,
+          "stem": "If Linus Torvalds (26) __________ (not / decide)",
+          "options": {
+            "A": "doesn't decide",
+            "B": "didn't decide",
+            "C": "had not decided",
+            "D": "wouldn't decide"
+          },
+          "correct": "C"
+        },
+        {
+          "id": 27,
+          "stem": "Today, we (27) __________ (benefit)",
+          "options": {
+            "A": "benefit",
+            "B": "benefits",
+            "C": "benefited",
+            "D": "benefiting"
+          },
+          "correct": "A"
+        },
+        {
+          "id": 28,
+          "stem": "It is (28) __________ (easy) to forget",
+          "options": {
+            "A": "easy",
+            "B": "easier",
+            "C": "easiest",
+            "D": "easily"
+          },
+          "correct": "A"
+        },
+        {
+          "id": 29,
+          "stem": "As technology (29) __________ (continue) to advance",
+          "options": {
+            "A": "continue",
+            "B": "continuing",
+            "C": "continued",
+            "D": "continues"
+          },
+          "correct": "D"
+        },
+        {
+          "id": 30,
+          "stem": "Principles will remain (30) __________ (important)",
+          "options": {
+            "A": "important",
+            "B": "more important",
+            "C": "most important",
+            "D": "importantly"
+          },
+          "correct": "B"
+        }
+      ],
+      "instruction": "Transform the verb into the correct grammatical form"
+    }
+  ]
+}
